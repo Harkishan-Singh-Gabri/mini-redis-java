@@ -1,0 +1,7 @@
+# Maven 
+target/ 
+.idea/ 
+*.iml 
+*.log 
+snapshot.db 
+wal.log 
